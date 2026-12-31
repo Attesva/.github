@@ -6,7 +6,7 @@
 
 Attesva is an independent AI governance platform from [SusyLabs](https://susylabs.com). It gives companies and governments one place to control the AI and agents that run through it. It belongs to no AI provider.
 
-> **Status: in build.** Only the website is live. The product is not publicly available yet, and no certification is held. The repositories in this organisation are private.
+> **Status: private preview.** It is not a public service yet, and no certification is held. The repositories in this organisation are private.
 
 ## What it does
 
